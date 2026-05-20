@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bundleid</key>
+	<string>dev.scltnv.alfred.cmux-open</string>
+	<key>category</key>
+	<string>Tools</string>
+	<key>connections</key>
+	<dict>
+		<key>7624D061-6B28-41D3-BD1A-779BD94E6DC5</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>79940787-3653-444F-944E-74E4F1C335EA</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+	</dict>
+	<key>createdby</key>
+	<string>scaltinov</string>
+	<key>description</key>
+	<string>選択中のフォルダを cmux で開く</string>
+	<key>disabled</key>
+	<false/>
+	<key>name</key>
+	<string>Open in cmux</string>
+	<key>objects</key>
+	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>acceptsmulti</key>
+				<true/>
+				<key>filetypes</key>
+				<array>
+					<string>public.folder</string>
+				</array>
+				<key>name</key>
+				<string>Open in cmux</string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.trigger.action</string>
+			<key>uid</key>
+			<string>7624D061-6B28-41D3-BD1A-779BD94E6DC5</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>script</key>
+				<string>for p in "$@"; do open -a cmux "$p"; done</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>type</key>
+				<integer>0</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>79940787-3653-444F-944E-74E4F1C335EA</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+	</array>
+	<key>readme</key>
+	<string>Finder で選択中のフォルダ、または Alfred のファイルナビ中のフォルダに対し File Action「Open in cmux」を実行すると、そのディレクトリを cmux の新ワークスペースで開く。複数フォルダ選択時は各々を開く。
+
+cmux CLI は /Applications/cmux.app/Contents/Resources/bin/cmux を絶対パスで呼ぶ（PATH 上に cmux があればそちらを優先）。3台の Mac いずれも cmux.app が /Applications にあれば同じく動作する。</string>
+	<key>uidata</key>
+	<dict>
+		<key>7624D061-6B28-41D3-BD1A-779BD94E6DC5</key>
+		<dict>
+			<key>xpos</key>
+			<integer>100</integer>
+			<key>ypos</key>
+			<integer>120</integer>
+		</dict>
+		<key>79940787-3653-444F-944E-74E4F1C335EA</key>
+		<dict>
+			<key>xpos</key>
+			<integer>430</integer>
+			<key>ypos</key>
+			<integer>120</integer>
+		</dict>
+	</dict>
+	<key>version</key>
+	<string>1.0</string>
+	<key>webaddress</key>
+	<string></string>
+</dict>
+</plist>
